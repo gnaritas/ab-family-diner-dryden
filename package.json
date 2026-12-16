@@ -1,0 +1,7 @@
+{
+  "name": "ab-family-diner-dryden",
+  "version": "1.0.0",
+  "description": "A&B Family Diner — all-day breakfast, burgers and home-style dinners, 85 North Street, Dryden NY — static site + contact relay",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}

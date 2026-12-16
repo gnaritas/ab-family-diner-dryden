@@ -1,0 +1,62 @@
+{
+ "slug": "ab-family-diner-dryden",
+ "biz": "A&B Family Diner",
+ "detail_name": "A \\u0026 B FAMILY DINER",
+ "matched_name": "A & B FAMILY DINER",
+ "matched_addr": "85 North St, Dryden, NY 13053",
+ "fid": "0x89da7b004c59bccb:0x89f2ed18d00d2245",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-16T02:09:47-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj9ze9r3JfnUIezMzwMpXHB2MTSlnH3kflstlOiaOVSt9q7qASdTz1TdGRCd8ie7AFOOFQ1vOa_6NPozc4Fg9hUMfSfA5He53JKRHV_6_E0Y8xPkfmqhdvnFfwJVkO_hAcLqQZLjp8THyM=w900-h675-p-k-no",
+   "bytes": 130782,
+   "w": 900,
+   "h": 675,
+   "sha256": "9391106d0ec55e8b"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgrz-sz6LZme04DYx6Kqqe411sA8ttoXB0E9tiZDwkj4C-o_oyCdK34zx738zNsl4-Fp362HweW4bTAINRwr8TS2YMhZtkktBF8IxbywKaSHd2aTXFAZNzIaWO7AVyvMZBp-uUP-2RB5Wba=w900-h675-p-k-no",
+   "bytes": 90586,
+   "w": 900,
+   "h": 675,
+   "sha256": "132e88b36efc2d4e"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiIQG_nta0advWnR5-9Cnpvat3CaroEhJi2lVjSYYMzZ4Guvmk-jYMvlPlKvZyPzIxHxDCQ5fU1pPYkcs0rbYGNIUn_M3yXV1kYiFupq9032T0xDOocoHKqWXLKPYLLQ7SBtdU72gv02JM=w900-h675-p-k-no",
+   "bytes": 134947,
+   "w": 900,
+   "h": 675,
+   "sha256": "e5ca5c085cf7ebe5"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjrpKy8O1b6Z4jq2HtbWTibgtLhXw44olG-dDrHMs8MgO-xyovq52elBT2tcrpBLFCQRbSG_YYAkpL81iOTY3KgAFcsN0k32Qb35PFogw5TZsEGyu9iXYQ8bksuIm4egHnqaNqXewE2Dzgv=w900-h675-p-k-no",
+   "bytes": 142037,
+   "w": 900,
+   "h": 675,
+   "sha256": "1bce804cc301ceda"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wig4qWQ8teD3MySdGVdu4ajRgQtCZV_crk3mhkAhMSHD9ZoG_E8d-dm3b9CCGenl4sJoJL1e6il9rYpra8JOsevVV5G3bZoFtcIZhNn5MYt-wmX19Pbd5B_HEscPwdHcSTvWgCbZCEWA3yA=w900-h675-p-k-no",
+   "bytes": 144012,
+   "w": 900,
+   "h": 675,
+   "sha256": "0932e7a9c26298b1"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgqGhPweOGItzoMiSkchHjFRau4kM4Bdm5-m81ip0zeVAd6Bq7ag7fSw_gsdaaDUk2VJnOOupbXtZLNXx0eRhj_HsKli9hm4JEFagASnKHsz6lKN82nAiN32pUMK7sTtSl0aiNDWVKQlB9O=w900-h675-p-k-no",
+   "bytes": 213657,
+   "w": 900,
+   "h": 675,
+   "sha256": "38f342b2e8c3aefd"
+  }
+ ],
+ "photos_available_on_listing": 7
+}
